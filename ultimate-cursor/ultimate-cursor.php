@@ -4,7 +4,7 @@
  * Plugin Name:                 Ultimate Cursor – Interactive and Animated Custom Cursor and Background Effects Toolkit
  * Plugin URI:                  https://wpxero.com/plugins/ultimate-cursor
  * Description:                 Make Your Website Stand Out with Unique Cursor Effects and Smooth Animations!🚀
- * Version:                     2.5.3
+ * Version:                     2.5.4
  * Author:                      WPXERO
  * Author URI:                  https://wpxero.com/plugins/ultimate-cursor
  * Requires at least:           6.0
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'UCA_VERSION' ) ) {
-	define( 'UCA_VERSION', '2.5.3' );
+	define( 'UCA_VERSION', '2.5.4' );
 }
 
 
@@ -159,15 +159,13 @@ class UltimateCursor {
 							),
 							'menu'                => array(
 								'slug'       => 'ultimate-cursor',
-								'first-path' => 'admin.php?page=ultimate-cursor',
+								'first-path' => 'admin.php?page=ultimate-cursor&sub_page=settings',
 								'support'    => false,
 								'contact'    => false,
 								'pricing'    => true,
 							),
 						)
 					);
-
-					$this->skip_first_run_opt_in();
 
 					// Signal that Freemius SDK is initiated
 					do_action( 'ultimate_cursor_fs_loaded' );
@@ -184,49 +182,6 @@ class UltimateCursor {
 		return $this->freemius;
 	}
 
-
-	/**
-	 * Don't put the Freemius opt-in screen in front of the plugin.
-	 *
-	 * By default the SDK replaces the plugin's page with its opt-in screen
-	 * (and adds a "one step away" admin notice) until the user answers. For a
-	 * user who has not answered yet, record the same choice the "Skip" button
-	 * makes — a local flag only; nothing is sent to Freemius — so the first
-	 * screen is the product. Opt-in stays available and explicit: through the
-	 * SDK's "Opt In" link on the Plugins screen, and through a one-time
-	 * invitation in the dashboard after a week of use
-	 * (src/admin/components/review-prompt.js → OptInPrompt).
-	 *
-	 * Not applied while the Pro add-on is active: a buyer needs the opt-in /
-	 * license screen to activate their license.
-	 */
-	private function skip_first_run_opt_in() {
-		$fs = $this->freemius;
-
-		if ( ! is_object( $fs ) || class_exists( 'Ultimate_Cursor_Pro' ) ) {
-			return;
-		}
-
-		/**
-		 * Filter whether the Freemius opt-in screen is skipped on first run.
-		 *
-		 * @param bool $skip Whether to skip. Default true.
-		 */
-		if ( ! apply_filters( 'ultimate_cursor_skip_first_run_opt_in', true ) ) {
-			return;
-		}
-
-		if (
-			! method_exists( $fs, 'skip_connection' ) ||
-			$fs->is_registered() ||
-			$fs->is_anonymous() ||
-			$fs->is_pending_activation()
-		) {
-			return;
-		}
-
-		$fs->skip_connection();
-	}
 
 	/**
 	 * URL of the Freemius opt-in screen for a user who has not opted in, or

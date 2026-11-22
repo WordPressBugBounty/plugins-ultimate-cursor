@@ -3,7 +3,7 @@ Contributors: wpxero
 Tags: custom cursor, animated cursor, mouse cursor, cursor, background effects
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 2.5.3
+Stable tag: 2.5.4
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -253,6 +253,9 @@ Freemius [Terms of Service](https://freemius.com/terms/) and [Privacy Policy](ht
 
 == Upgrade Notice ==
 
+= 2.5.4 =
+Dashboard fixes for WordPress 7 (dropdowns, tab titles, preview) and the standard Freemius opt-in on new installs.
+
 = 2.5.3 =
 Fixes license activation for Ultimate Cursor Pro when WordPress installed it in a folder with a random name.
 
@@ -269,6 +272,12 @@ If you use Ultimate Cursor Pro, update Pro to 2.1.0 or newer first. Cleaner dash
 Major update: Interactive Hover (Pro) — hover scale, colors, glow, magnetic attraction and cursor labels — plus 9 new cursor shapes and important shape fixes.
 
 == Changelog ==
+
+= 2.5.4 – November 22, 2026 =
+* Improved: New installs see the standard Freemius screen on activation to opt in to security and feature update emails; Skip takes you straight to Cursors, and you can still opt in later from the dashboard.
+* Fixed: Dropdowns in the dashboard cut off their selected value at the top on WordPress 7.
+* Fixed: The browser tab now names the dashboard page you are on (it always said "Cursors").
+* Fixed: The cursor preview no longer shows a cut-off copy of the cursor in its corner before you move the pointer over it, or its last frame after you leave.
 
 = 2.5.3 – November 18, 2026 =
 * Fixed: With Ultimate Cursor Pro installed in a folder other than ultimate-cursor-pro (WordPress 7 can add a random suffix when you upload the zip), the license can now be activated — the license screen was missing and Pro stayed locked
@@ -433,70 +442,70 @@ Major update: Interactive Hover (Pro) — hover scale, colors, glow, magnetic at
 * Fixed: minor issues and made some internal improvements to enhance the overall user experience.
 * Improved: removed enable transition and hide default cursor from animated cursor
 
-= 1.7.8 – 11th November 2025 =
+= 1.7.8 – November 11, 2025 =
 * Fixed: Astra theme compatibility issue
 
-= 1.7.7 – 27th October 2025 =
+= 1.7.7 – October 27, 2025 =
 * Fixed: disabled default cursor not working for the link, button input field ect. (thanks to [Daria](https://wordpress.org/support/users/dariatym/))
 
-= 1.7.6 – 25th October 2025 =
+= 1.7.6 – October 25, 2025 =
 * Fixed: Disabled admin notice for the Pro version to maintain a professional and uncluttered user experience.
 
-= 1.7.5 – 25th October 2025 =
+= 1.7.5 – October 25, 2025 =
 * Improved: Offer launched for Ultimate Cursor Pro Halloween and Black Friday promotions, aligned with WordPress's commitment to promotional events during the holiday season.
 
-= 1.7.4 – 5th October 2025 =
+= 1.7.4 – October 5, 2025 =
 * Improved: The Freemius SDK has been updated to ensure the plugin's reliance on the SDK is maintained in a professional manner.
 
-= 1.7.3 – 2nd October 2025 =
+= 1.7.3 – October 2, 2025 =
 * Improved: Additional 10+ cursor shapes have been added to the premium version
 * Fixed: Minor issues in the settings panel have been resolved to improve overall usability.
 
-= 1.7.2 – 17th September 2025 =
+= 1.7.2 – September 17, 2025 =
 * Fixed: Custom cursor now properly displays in all modal overlays and popup elements across all themes by ensuring correct z-index layering
 * Thanks: Special appreciation to [logaen](https://wordpress.org/support/users/logaen/) for reporting this issue
 
-= 1.7.1 – 15th September 2025 =
+= 1.7.1 – September 15, 2025 =
 * Improved: The Freemius SDK has been updated to ensure the plugin's reliance on the SDK is maintained in a professional manner.
 
-= 1.7.0 – 14th September 2025 =
+= 1.7.0 – September 14, 2025 =
 * New: New Cursor Type Click Particles feature added
 * New: New Cursor Type Click Particles customization options added (premium version)
 * Improved: Improve license system
 * Improved: Significant performance optimization for all cursor animations
 
-= 1.6.1 – 3rd September 2025 =
+= 1.6.1 – September 3, 2025 =
 * Fixed: Resolved Click Spark cursor effects compatibility issues with default WordPress themes
 * Improved: Optimized plugin initialization sequence for improved cross-theme compatibility
 * Improved: Enhanced cursor rendering performance across various WordPress environments
 
-= 1.6.0 – 31st August 2025 =
+= 1.6.0 – August 31, 2025 =
 * New: Click Spark feature added
 * New: Click Spark customization options added (premium version)
 * New: Compatibility with Elementor latest version
 * Improved: Significant performance optimization for all cursor animations
 
-= 1.5.2 – 16th August 2025 =
+= 1.5.2 – August 16, 2025 =
 * New: Splash Cursor Size option added
 * New: Compatibility with Elementor latest version
 * Improved: Performance optimization for cursor animations
 * Improved: Translation files with new strings
 
-= 1.5.1 – 9th July 2025 =
+= 1.5.1 – July 9, 2025 =
 * Fixed: Security vulnerabilities in cursor rendering functions
 * Fixed: XSS protection for custom cursor text content
 * Improved: Code structure and documentation for better maintainability
 * Improved: Admin panel responsiveness on mobile devices
 * Improved: Compatibility with popular caching plugins
 
-= 1.5.0 – 6th July 2025 =
+= 1.5.0 – July 6, 2025 =
 * New: Comprehensive Pro features customization options integrated into premium version
 * Improved: Significant performance optimization for all cursor animations
 * Improved: Reduced JavaScript footprint for faster page loading
 * Fixed: Compatibility issues with latest WordPress 6.8.1
 * Fixed: Edge cases in cursor positioning on complex layouts
 
-= 1.4.4 – 20th June 2025 =
+= 1.4.4 – June 20, 2025 =
 * New: New Magnetic cursor functionality with smooth attraction effects
 * New: Enhanced cursor trail effects with customizable particle systems
 * New: Advanced cursor scaling options for different interaction states
@@ -504,77 +513,77 @@ Major update: Interactive Hover (Pro) — hover scale, colors, glow, magnetic at
 * Fixed: Resolved compatibility issues with latest WordPress 6.9
 * Fixed: Optimized memory usage for better overall plugin performance
 
-= 1.4.3 – 14th June 2025 =
+= 1.4.3 – June 14, 2025 =
 * New: New Trail cursor functionality for enhanced user interaction
 * New: Advanced customization options for Shaped Cursor including color and size parameters
 * Improved: Optimized cursor performance and reduced latency for smoother operation
 * Fixed: Refined UI/UX elements in the settings panel for improved usability
 * Fixed: Resolved compatibility issues with the latest WordPress version
 
-= 1.4.2 – 30th May 2025 =
+= 1.4.2 – May 30, 2025 =
 * New: New loading cursor animation with smooth transitions
 * New: Option to hide custom cursor on touch devices, mobile, and tablets for better user experience
 * Improved: Improved cursor performance and reduced lag
 
-= 1.4.1 – 26th May 2025 =
+= 1.4.1 – May 26, 2025 =
 * Fixed: Various control-related bugs and UI inconsistencies
 * Fixed: Color picker and unit control issues in the settings panel
 * Fixed: Border style application for text cursors
 
-= 1.4.0 – 15th May 2025 =
+= 1.4.0 – May 15, 2025 =
 * New: New Shapes cursor feature with 5 modern cursor styles for enhanced visual customization
 * New: Multiple cursor configurations - now you can have different cursor effects on different parts of your website
 * New: Selective cursor application - now you can choose to display the custom cursor on specific pages, CSS selectors, or HTML elements
 * Improved: User experience with more control over where cursor effects are applied
 * Fixed: Minor UI/UX improvements in settings panel
 
-= 1.3.8 – 1st May 2025 =
+= 1.3.8 – May 1, 2025 =
 * New: Animated cursor bubble customization options added.
 * Fixed: compatibility issues with Elementor.
 * Fixed: compatibility issues with WordPress 6.8.1
 
-= 1.3.7 – 20th April 2025 =
+= 1.3.7 – April 20, 2025 =
 * New: Cursor Type Icon feature with 75+ built-in icons for enhanced customization.
 * Improved: Redesigned Dashboard UI for improved user experience and suppressed unnecessary notices for a cleaner interface.
 
-= 1.3.6 – 15th April 2025 =
+= 1.3.6 – April 15, 2025 =
 * Fixed: Style not applied to the image cursor.
 
-= 1.3.5 – 14th April 2025 =
+= 1.3.5 – April 14, 2025 =
 * New: Cursor Type Image features added
 * Fixed: Border Style issue to the cursor type text
 
-= 1.3.4 – 11th April 2025 =
+= 1.3.4 – April 11, 2025 =
 * New: cursor Type text styling options added.
 * Improved: Improved Dashboard design for better user experience.
 * Fixed: some minor issues are fixed.
 * Fixed: compatibility issues with Elementor.
 * Fixed: compatibility issues with WordPress 6.8
 
-= 1.3.3 – 26th March 2025 =
+= 1.3.3 – March 26, 2025 =
 * Fixed: Some minor issues are fixed.
 * Fixed: compatibility issues with Elementor.
 
-= 1.3.0 – 12th March 2025 =
+= 1.3.0 – March 12, 2025 =
 * New: Splash Cursor feature added to the global Cursor
 * New: Bubble Cursor feature added to the global Cursor
 * New: Cursor Follow Text feature added to the global Cursor
 
-= 1.2.3 – 30th January 2025 =
+= 1.2.3 – January 30, 2025 =
 * Improved: Compatibility updates for the latest versions of WordPress and Elementor.
 
-= 1.2.2 – 21st December 2024 =
+= 1.2.2 – December 21, 2024 =
 * Improved: System improvements
 * Improved: Compatibility updates for the latest versions of WordPress and Elementor.
 
-= 1.2.1 – 21st October 2024 =
+= 1.2.1 – October 21, 2024 =
 * Improved: Compatibility updates for the latest versions of WordPress and Elementor.
 
-= 1.2.0 – 8th October 2023 =
+= 1.2.0 – October 8, 2023 =
 * Fixed: compatibility issues with Elementor.
 * Fixed: Minor bug fixes.
 
-= 1.1.0 – 15th March 2023 =
+= 1.1.0 – March 15, 2023 =
 * Fixed: Addressed Elementor compatibility issues.
 
 = 1.0.0 – Initial Release =
