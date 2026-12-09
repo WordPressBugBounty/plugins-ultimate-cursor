@@ -2,7 +2,7 @@
 # This file is distributed under the GPL3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ultimate Cursor – Interactive and Animated Custom Cursor and Background Effects Toolkit 2.5.4\n"
+"Project-Id-Version: Ultimate Cursor – Interactive and Animated Custom Cursor and Background Effects Toolkit 2.5.5\n"
 "Report-Msgid-Bugs-To: https://github.com/WPXERO/ultimate-cursor/issues\n"
 "Last-Translator: WPXERO\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"

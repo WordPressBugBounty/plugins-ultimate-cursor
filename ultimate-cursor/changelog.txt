@@ -1,3 +1,6 @@
+= 2.5.5 – December 9, 2026 =
+* Tested with WordPress 7.2.
+
 = 2.5.4 – November 22, 2026 =
 - Improved: New installs see the standard Freemius screen on activation to opt in to security and feature update emails; Skip takes you straight to Cursors, and you can still opt in later from the dashboard.
 - Fixed: Dropdowns in the dashboard cut off their selected value at the top on WordPress 7.

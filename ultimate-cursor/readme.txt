@@ -2,8 +2,8 @@
 Contributors: wpxero
 Tags: custom cursor, animated cursor, mouse cursor, cursor, background effects
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 2.5.4
+Tested up to: 7.2
+Stable tag: 2.5.5
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -253,6 +253,9 @@ Freemius [Terms of Service](https://freemius.com/terms/) and [Privacy Policy](ht
 
 == Upgrade Notice ==
 
+= 2.5.5 =
+Compatibility update for WordPress 7.2. Safe drop-in update.
+
 = 2.5.4 =
 Dashboard fixes for WordPress 7 (dropdowns, tab titles, preview) and the standard Freemius opt-in on new installs.
 
@@ -272,6 +275,9 @@ If you use Ultimate Cursor Pro, update Pro to 2.1.0 or newer first. Cleaner dash
 Major update: Interactive Hover (Pro) — hover scale, colors, glow, magnetic attraction and cursor labels — plus 9 new cursor shapes and important shape fixes.
 
 == Changelog ==
+
+= 2.5.5 – December 9, 2026 =
+* Tested with WordPress 7.2.
 
 = 2.5.4 – November 22, 2026 =
 * Improved: New installs see the standard Freemius screen on activation to opt in to security and feature update emails; Skip takes you straight to Cursors, and you can still opt in later from the dashboard.
